@@ -48,7 +48,7 @@
     "@radix-ui/react-tooltip": "^1.2.8",
     "@radix-ui/react-use-controllable-state": "^1.2.2",
     "ahooks": "^3.9.5",
-    "ai": "^5.0.30",
+    "ai": "^5.0.52",
     "allotment": "^1.20.4",
     "better-sqlite3": "^12.2.0",
     "class-variance-authority": "^0.7.1",
