@@ -96,7 +96,7 @@
     "@types/react-dom": "^19.1.6",
     "@vitejs/plugin-react": "^4.7.0",
     "@vitejs/plugin-react-swc": "^3.9.0",
-    "axios": "^1.7.3",
+    "axios": "^1.13.5",
     "chardet": "^2.1.0",
     "code-inspector-plugin": "^0.20.14",
     "dexie": "^4.0.8",
